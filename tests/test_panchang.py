@@ -1,0 +1,19 @@
+
+import json
+
+from astrology.panchang import calculate_panchang
+
+
+result = calculate_panchang(
+    date="2015-09-25",
+    time="13:29:13",
+    place_name="Bangalore",
+    latitude=12.972,
+    longitude=77.594,
+    timezone=5.5
+)
+
+print("\nPANCHANG CALCULATION RESULTS")
+print("=" * 60)
+
+print(json.dumps(result, indent=4))

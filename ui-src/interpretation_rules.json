@@ -1,0 +1,55 @@
+
+{
+  "system": "Parashari Vedic Astrology",
+  "version": "1.0",
+  "interpretation_policy": {
+    "certainty": "non_deterministic",
+    "claims": "traditional_interpretations",
+    "avoid_guarantees": true,
+    "require_multiple_factors": true
+  },
+  "house_meanings": {
+    "1": ["personality", "nature", "intellect", "wellbeing"],
+    "2": ["wealth", "family", "speech", "resources"],
+    "3": ["courage", "communication", "siblings", "effort"],
+    "4": ["home", "mother", "comfort", "property"],
+    "5": ["learning", "knowledge", "intelligence", "creativity"],
+    "6": ["competition", "debts", "obstacles", "conflicts"],
+    "7": ["marriage", "partnerships", "business", "trade"],
+    "8": ["transformation", "inheritance", "shared resources"],
+    "9": ["fortune", "dharma", "higher principles", "pilgrimage"],
+    "10": ["profession", "career", "authority", "reputation"],
+    "11": ["income", "gains", "networks", "aspirations"],
+    "12": ["expenses", "expenditure", "retreat", "foreign residence"]
+  },
+  "life_domains": {
+    "career": {
+      "relevant_houses": [10, 6, 11, 2, 9, 5],
+      "description": "Career, professional development and opportunities"
+    },
+    "education": {
+      "relevant_houses": [5, 4, 9],
+      "description": "Learning, knowledge and higher education"
+    },
+    "finances": {
+      "relevant_houses": [2, 11, 10, 12],
+      "description": "Wealth, income, professional earnings and expenditure"
+    },
+    "relationships": {
+      "relevant_houses": [7, 2, 5],
+      "description": "Partnerships, relationships and family connections"
+    },
+    "family": {
+      "relevant_houses": [2, 4, 3],
+      "description": "Family relationships, home and close connections"
+    },
+    "personal_growth": {
+      "relevant_houses": [1, 5, 9, 3],
+      "description": "Personality, learning, principles and personal development"
+    },
+    "overall_life": {
+      "relevant_houses": [1, 2, 4, 5, 7, 9, 10, 11, 12],
+      "description": "Broad life themes and development"
+    }
+  }
+}

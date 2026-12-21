@@ -1,0 +1,9 @@
+PyJHora==5.0.6
+pyswisseph
+requests
+python-dotenv
+fastapi
+uvicorn[standard]
+
+fastapi
+uvicorn[standard]
