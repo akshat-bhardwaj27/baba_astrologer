@@ -28,7 +28,7 @@
 
 <p align="center">
   <a href="https://baba-astrologer.onrender.com/">
-    <img src="https://img.shields.io/badge/🚀_EXPLORE_LIVE_DEMO-6C43C0?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_LIVE_DEMO-6C43C0?style=for-the-badge" height="48"/>
   </a>
 </p>
 
